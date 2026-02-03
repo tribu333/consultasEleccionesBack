@@ -21,7 +21,8 @@ public class WebConfig {
             "http://localhost:5173",
             "http://localhost:3000",  // por si usas otro puerto
             "http://10.31.100.45:5173",  // tu IP local
-            "http://10.31.100.*:5173"     // cualquier máquina en tu red 10.31.100.x
+            "http://10.31.100.*:5173",     // cualquier máquina en tu red 10.31.100.x
+            "https://366372ad9f62.ngrok-free.app"
         ));
         
         config.addAllowedHeader("*");
